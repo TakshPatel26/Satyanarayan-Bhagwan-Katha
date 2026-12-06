@@ -1,11 +1,11 @@
 import React, { useEffect } from 'react';
 import Lenis from 'lenis';
 import { Toaster } from 'sonner';
-import Hero from './components/Hero';
-import Marquee from './components/Marquee';
-import Invitation from './components/Invitation';
-import Venue from './components/Venue';
-import Footer from './components/Footer';
+import Hero from './Hero';
+import Marquee from './Marquee';
+import Invitation from './Invitation';
+import Venue from './Venue';
+import Footer from './Footer';
 import './App.css';
 
 class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { hasError: boolean }> {

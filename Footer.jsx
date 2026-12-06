@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { event, footer } from '../content';
+import { event, footer } from './content';
 import { Divider, Diya, OmMark } from './Ornaments';
 
 export default function Footer() {

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Expand } from 'lucide-react';
-import { event, invitationLetter } from '../content';
+import { event, invitationLetter } from './content';
 import { OmMark, Divider, Swastik } from './Ornaments';
 
 const SectionHead = () => (
@@ -78,7 +78,7 @@ export default function Invitation() {
                         data-testid="user-invitation-image-frame"
                     >
                         <img
-                            src={hasCard ? event.invitationImage : 'images/kalash-puja.jpg'}
+                            src={hasCard ? event.invitationImage : event.kalashImage}
                             alt="આમંત્રણ પત્રિકા"
                             className="absolute inset-0 w-full h-full object-cover"
                         />

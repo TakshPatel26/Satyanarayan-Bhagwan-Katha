@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { toast } from 'sonner';
 import { MapPin, Copy, CalendarPlus, Sparkles } from 'lucide-react';
-import { event, venueNotes } from '../content';
+import { event, venueNotes } from './content';
 import { Divider } from './Ornaments';
 
 const ease = [0.16, 1, 0.3, 1];
@@ -146,7 +146,7 @@ export default function Venue() {
                         data-testid="venue-kalash-frame"
                     >
                         <img
-                            src="images/kalash-puja.jpg"
+                            src={event.kalashImage}
                             alt="પુણ્ય કલશ અને દીવો"
                             className="absolute inset-0 w-full h-full object-cover"
                         />

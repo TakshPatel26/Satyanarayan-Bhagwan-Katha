@@ -1,4 +1,4 @@
-import { marqueePhrases } from '../content';
+import { marqueePhrases } from './content';
 
 const Row = ({ hidden }) => (
     <div aria-hidden={hidden ? 'true' : undefined} className="flex shrink-0 items-center">

@@ -1,8 +1,11 @@
+import heroMandapImage from './hero-mandap.jpg';
+import invitationCardImage from './invitation-card.jpg';
+import kalashPujaImage from './kalash-puja.jpg';
+
 // ─────────────────────────────────────────────────────────────
 //  બધી વિગતો અહીં એક જ જગ્યાએ છે — તારીખ, સમય, સરનામું, પરિવારનું નામ.
 //  (હાલની વિગતો નમૂના તરીકે છે; તમારી વાસ્તવિક વિગતો મુજબ બદલી શકાય છે.)
-//  આમંત્રણ પત્રિકાની ઇમેજ public/images/invitation-card.jpg માં મૂકતાં
-//  invitationImage ની વેલ્યુ '/images/invitation-card.jpg' કરવાની રહેશે.
+//  Images are imported so Vite fingerprints and deploys them with the app.
 // ─────────────────────────────────────────────────────────────
 
 export const event = {
@@ -22,7 +25,9 @@ export const event = {
         'Taksh Patel  ·  Pahal Patel',
     ],
     hostFamily: '(JP Family, Kadi)',
-    invitationImage: 'images/invitation-card.jpg',
+    invitationImage: invitationCardImage,
+    heroImage: heroMandapImage,
+    kalashImage: kalashPujaImage,
     icsStartUTC: '20261213T113000Z',
     icsEndUTC: '20261213T140000Z',
 };
