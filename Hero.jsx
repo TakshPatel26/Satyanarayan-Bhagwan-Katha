@@ -7,10 +7,10 @@ import {
     useSpring,
 } from 'framer-motion';
 import { ChevronDown, MapPin, CalendarClock } from 'lucide-react';
-import { event } from '../content';
+import { event } from './content';
 import { Toran, Diya, Bell } from './Ornaments';
 import Embers from './Embers';
-import { scrollToId } from '../lib/scroll';
+import { scrollToId } from './scroll';
 
 const MaskLine = ({ children, delay = 0, className = '' }) => (
     <span className="block overflow-hidden pb-1">
@@ -57,7 +57,7 @@ export default function Hero() {
         >
             <motion.div style={{ y: bgY, scale: bgScale }} className="absolute inset-0">
                 <img
-                    src="images/hero-mandap.jpg"
+                    src={event.heroImage}
                     alt="સોનેરી મંડપ"
                     className="w-full h-full object-cover"
                 />
