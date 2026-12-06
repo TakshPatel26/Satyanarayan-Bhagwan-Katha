@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/* ────────────────────────────────────────────────────────────────
+   Temple theme tokens (Tailwind v4 @theme)
+   ──────────────────────────────────────────────────────────────── */
+@theme {
+  --color-temple-void: #0d0704;
+  --color-temple-mahogany: #28100c;
+  --color-temple-foil: #fbbf24;
+  --color-temple-brass: #b45309;
+  --color-temple-sindoor: #d92d20;
+  --color-temple-chandan: #fef3c7;
+  --color-temple-ivory: #fdfbf7;
+
+  --font-display: "Baloo Bhai 2", "Noto Serif Gujarati", serif;
+  --font-serifgu: "Noto Serif Gujarati", serif;
+  --font-body: "Hind Vadodara", sans-serif;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   Base
+   ──────────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  margin: 0;
+  background-color: #0d0704;
+  color: #fdfbf7;
+  font-family: "Hind Vadodara", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* subtle temple grain over everything */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: rgba(251, 191, 36, 0.85);
+  color: #0d0704;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #12070a;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #b45309, #78350f);
+  border-radius: 8px;
+  border: 2px solid #12070a;
+}
+
+/* ────────────────────────────────────────────────────────────────
+   Keyframes
+   ──────────────────────────────────────────────────────────────── */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes flameFlicker {
+  0%,
+  100% {
+    transform: scale(1) skewX(0deg);
+    opacity: 1;
+  }
+  25% {
+    transform: scale(1.05, 0.94) skewX(1.5deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(0.96, 1.07) skewX(-1deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scale(1.03, 0.97) skewX(-2deg);
+    opacity: 0.95;
+  }
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes bellSwing {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes emberRise {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  85% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(-72vh) translateX(var(--drift, 24px));
+    opacity: 0;
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-18deg);
+  }
+}
+
+/* ────────────────────────────────────────────────────────────────
+   Ornament / utility classes
+   ──────────────────────────────────────────────────────────────── */
+.flame {
+  animation: flameFlicker 1.6s ease-in-out infinite;
+  transform-origin: 50% 95%;
+}
+
+.glow-pulse {
+  animation: glowPulse 2.4s ease-in-out infinite;
+}
+
+.bell-swing {
+  animation: bellSwing 4.2s ease-in-out infinite;
+  transform-origin: 50% 0%;
+}
+
+.float-y {
+  animation: floatY 6s ease-in-out infinite;
+}
+
+.ember {
+  position: absolute;
+  bottom: -12px;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle,
+    #fde68a 0%,
+    #f59e0b 55%,
+    rgba(217, 119, 6, 0) 100%
+  );
+  filter: blur(0.4px);
+  animation: emberRise linear infinite;
+  pointer-events: none;
+}
+
+.gold-text {
+  background: linear-gradient(
+    180deg,
+    #fef3c7 8%,
+    #fbbf24 45%,
+    #d97706 78%,
+    #b45309 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.gold-sheen::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 34%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(254, 243, 199, 0.45),
+    transparent
+  );
+  animation: shimmerSweep 5.5s ease-in-out infinite;
+  animation-delay: 1.2s;
+  pointer-events: none;
+}
+
+.card-gold {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  background: linear-gradient(
+    180deg,
+    rgba(36, 15, 10, 0.82) 0%,
+    rgba(18, 7, 5, 0.95) 100%
+  );
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+.ornate-frame {
+  position: relative;
+  border: 1px solid rgba(251, 191, 36, 0.5);
+  outline: 1px solid rgba(245, 158, 11, 0.22);
+  outline-offset: 8px;
+  box-shadow:
+    0 0 0 12px rgba(13, 7, 4, 0.4),
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    inset 0 0 60px rgba(0, 0, 0, 0.45);
+}
+
+.text-glow-gold {
+  text-shadow:
+    0 0 28px rgba(251, 191, 36, 0.35),
+    0 2px 24px rgba(0, 0, 0, 0.8);
+}
+
+.section-eyebrow {
+  font-family: "Hind Vadodara", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #f59e0b;
+}
