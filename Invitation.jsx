@@ -79,7 +79,7 @@ export default function Invitation() {
                     >
                         <img
                             src={hasCard ? event.invitationImage : event.kalashImage}
-                            alt="આમંત્રણ પત્રિકા"
+                            alt="નિમંત્રણ પત્રિકા"
                             className="absolute inset-0 w-full h-full object-cover"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-temple-void/95 via-temple-void/25 to-transparent" />
@@ -124,7 +124,7 @@ export default function Invitation() {
                             exit={{ scale: 0.9, opacity: 0 }}
                             transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
                             src={event.invitationImage}
-                            alt="આમંત્રણ પત્રિકા"
+                            alt="નિમંત્રણ પત્રિકા"
                             className="max-h-[86vh] max-w-full rounded-xl border border-temple-foil/50 shadow-[0_30px_90px_rgba(0,0,0,.8)]"
                         />
                         <button

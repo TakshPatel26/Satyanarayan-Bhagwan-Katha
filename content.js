@@ -14,7 +14,7 @@ export const event = {
     title: 'શ્રી સત્યનારાયણ ભગવાનની કથા',
     titleLine1: 'શ્રી સત્યનારાયણ',
     titleLine2: 'ભગવાનની કથા',
-    inviteWord: 'પારિવારિક આમંત્રણ',
+    inviteWord: 'પારિવારિક નિમંત્રણ',
     date: 'Sunday, 13 December 2026',
     time: '5:00 PM થી',
     venueShort: 'C-1202, Arjun Skylife, Science City Road, Ahmedabad',
@@ -31,12 +31,12 @@ export const event = {
 };
 
 export const invitationLetter = {
-    eyebrow: 'સ્નેહભર્યું આમંત્રણ',
+    eyebrow: 'સ્નેહભર્યું નિમંત્રણ',
     salutation: 'સ્નેહી પરિવારજનો,',
     body: "અમારા પાવન ઘરે શ્રી સત્યનારાયણ ભગવાનની કથાનું આયોજન કરેલ છે. તો આપ સૌ પરિવારજનો આ કથાનો લાભ લેવા અને ભોજન સમારંભમાં પરિવાર સાથે પધારવા — અમારા JP પરિવાર, કડી તરફથી આ ભાવભર્યું નિમંત્રણ છે. કથા શ્રવણ, મંગલ આરતી તથા પ્રસાદના સેવન સાથે આ મંગલમય સમારંભની શોભા આપના સાનિધ્યથી વધશે.",
     signatureLabel: 'લિ. નિમંત્રક,',
-    framePlaceholderTitle: 'આમંત્રણ પત્રિકા',
-    framePlaceholderNote: 'આમંત્રણ પત્રિકા ટૂંક સમયમાં અહીં મુકાશે',
+    framePlaceholderTitle: 'નિમંત્રણ પત્રિકા',
+    framePlaceholderNote: 'નિમંત્રણ પત્રિકા ટૂંક સમયમાં અહીં મુકાશે',
     frameCta: 'પત્રિકા મોટી નિહાળો',
 };
 
@@ -123,5 +123,5 @@ export const venueNotes = [
 export const footer = {
     blessing: '॥ સર્વેષાં મંગલમ્ ભવતુ ॥',
     note: 'આપની પધરામણી એ જ અમારું પરમ અહોભાગ્ય છે. કોઈ ભેટ કે વ્યવહાર સ્વીકાર્ય નથી, માત્ર આપના સ્નેહ અને આશીર્વાદ સદૈવ અપેક્ષિત છે.',
-    inviteLine: 'હાર્દિક આમંત્રણ —',
+    inviteLine: 'હાર્દિક નિમંત્રણ —',
 };

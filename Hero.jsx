@@ -155,7 +155,7 @@ export default function Hero() {
                             onClick={() => scrollToId('invitation')}
                             className="gold-sheen rounded-full bg-gradient-to-b from-amber-300 to-amber-600 px-8 py-3 font-display font-bold text-temple-void text-lg shadow-[0_10px_36px_rgba(245,158,11,.4)] transition-transform duration-300 hover:scale-[1.04] active:scale-95"
                         >
-                            આમંત્રણ નિહાળો
+                            નિમંત્રણ નિહાળો
                         </button>
                         <button
                             data-testid="hero-vidhi-cta"
