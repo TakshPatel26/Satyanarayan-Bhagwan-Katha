@@ -105,13 +105,13 @@ export default function Hero() {
                     </p>
                     <p className="font-serifgu gold-text text-base sm:text-lg mb-4">{event.mantra}</p>
 
-                    <h1 className="font-display font-bold leading-[1.12] text-glow-gold">
-                        <MaskLine delay={0.3} className="text-4xl sm:text-5xl lg:text-6xl gold-text">
+                    <h1 className="font-display font-bold leading-[1.5] text-glow-gold">
+                        <span className="block py-2 text-4xl sm:text-5xl lg:text-6xl gold-text">
                             {event.titleLine1}
-                        </MaskLine>
-                        <MaskLine delay={0.42} className="text-4xl sm:text-5xl lg:text-6xl gold-text">
+                        </span>
+                        <span className="block py-2 text-4xl sm:text-5xl lg:text-6xl gold-text">
                             {event.titleLine2}
-                        </MaskLine>
+                        </span>
                     </h1>
 
                     <MaskLine delay={0.56} className="mt-3 text-lg sm:text-2xl font-display text-temple-chandan/95">
