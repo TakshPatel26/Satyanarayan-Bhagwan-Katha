@@ -28,14 +28,12 @@ export const event = {
     invitationImage: invitationCardImage,
     heroImage: heroMandapImage,
     kalashImage: kalashPujaImage,
-    icsStartUTC: '20261213T113000Z',
-    icsEndUTC: '20261213T140000Z',
 };
 
 export const invitationLetter = {
     eyebrow: 'સ્નેહભર્યું આમંત્રણ',
     salutation: 'સ્નેહી પરિવારજનો,',
-    body: "અમારા પાવન ઘરે શ્રી સત્યનારાયણ ભગવાનની કથાનું આયોજન કરેલ છે. તો આપ સૌ પરિવારજનો આ કથાનો દાવ દેવા અને ભોજન સમારંભમાં પરિવાર સાથે પધારવા — અમારા JP પરિવાર, કડી તરફથી આ ભાવનું નિમંત્રણ છે. કથા શ્રવણ, મંગલ આરતી તથા પ્રસાદના સેવન સાથે આ મંગલમય સમારંભની શોભા આપના સાનિધ્યથી વધશે.",
+    body: "અમારા પાવન ઘરે શ્રી સત્યનારાયણ ભગવાનની કથાનું આયોજન કરેલ છે. તો આપ સૌ પરિવારજનો આ કથાનો લાભ લેવા અને ભોજન સમારંભમાં પરિવાર સાથે પધારવા — અમારા JP પરિવાર, કડી તરફથી આ ભાવભર્યું નિમંત્રણ છે. કથા શ્રવણ, મંગલ આરતી તથા પ્રસાદના સેવન સાથે આ મંગલમય સમારંભની શોભા આપના સાનિધ્યથી વધશે.",
     signatureLabel: 'લિ. નિમંત્રક,',
     framePlaceholderTitle: 'આમંત્રણ પત્રિકા',
     framePlaceholderNote: 'આમંત્રણ પત્રિકા ટૂંક સમયમાં અહીં મુકાશે',
@@ -120,7 +118,6 @@ export const marqueePhrases = [
 export const venueNotes = [
     'ભોજન સમારંભ: Arjun Skylife Lawn Area — 7:30 PM થી',
     'Science City Road પર આવેલું — નકશામાં સરળતાથી મળી જશે',
-    'પ્રવેશ સર્વે માટે મુક્ત છે — માત્ર પરિવારનું આમંત્રણ',
 ];
 
 export const footer = {

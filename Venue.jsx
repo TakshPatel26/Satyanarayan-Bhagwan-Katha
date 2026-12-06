@@ -1,40 +1,10 @@
 import { motion } from 'framer-motion';
 import { toast } from 'sonner';
-import { MapPin, Copy, CalendarPlus, Sparkles } from 'lucide-react';
+import { MapPin, Copy, Sparkles } from 'lucide-react';
 import { event, venueNotes } from './content';
 import { Divider } from './Ornaments';
 
 const ease = [0.16, 1, 0.3, 1];
-
-const buildIcs = () =>
-    [
-        'BEGIN:VCALENDAR',
-        'VERSION:2.0',
-        'PRODID:-//ShriSatyanarayanKatha//Invite//GU',
-        'BEGIN:VEVENT',
-        'UID:satyanarayan-katha-home-invite',
-        'DTSTAMP:20261201T000000Z',
-        `DTSTART:${event.icsStartUTC}`,
-        `DTEND:${event.icsEndUTC}`,
-        `SUMMARY:${event.title}`,
-        `LOCATION:${event.address}`,
-        'DESCRIPTION:હાર્દિક આમંત્રણ — કથા શ્રવણ, આરતી અને મહાપ્રસાદ',
-        'END:VEVENT',
-        'END:VCALENDAR',
-    ].join('\r\n');
-
-const downloadIcs = () => {
-    const blob = new Blob([buildIcs()], { type: 'text/calendar;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'shri-satyanarayan-katha.ics';
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    URL.revokeObjectURL(url);
-    toast.success('કેલેન્ડર ફાઈલ ડાઉનલોડ થઈ ગઈ');
-};
 
 const copyAddress = async () => {
     try {
@@ -125,14 +95,6 @@ export default function Venue() {
                             >
                                 <Copy className="w-4 h-4" />
                                 સરનામું કૉપી કરો
-                            </button>
-                            <button
-                                onClick={downloadIcs}
-                                data-testid="calendar-ics-button"
-                                className="inline-flex items-center gap-2 rounded-full border border-temple-foil/45 px-6 py-3 font-display font-semibold text-temple-chandan hover:bg-temple-foil/10 transition-colors duration-300"
-                            >
-                                <CalendarPlus className="w-4 h-4" />
-                                કેલેન્ડરમાં ઉમેરો
                             </button>
                         </div>
                     </motion.div>
